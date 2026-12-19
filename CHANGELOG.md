@@ -9,7 +9,7 @@
 - 扫码配对后可在局域网内加密同步。系统保护配对密钥，删除标记不包含事项原文。原始导入文件保持不变。
 - 首次使用时显示协议。点击右下角版本号可查看关于页面和许可说明。
 
-建议两端同步升级。旧版本无法读取升级后的密钥和删除标记，请勿降级。网络隔离或手机后台挂起可能中断同步，同时编辑可能互相覆盖。重要操作前请单独备份。
+网络隔离或手机后台挂起可能中断同步，同时编辑可能互相覆盖。重要操作前请单独备份。
 
 ### English
 
@@ -18,4 +18,4 @@
 - Pair by QR code for encrypted LAN sync. The operating system protects pairing keys. Deletion markers omit task text. Original import files remain unchanged.
 - Review the terms on first use. Tap the version number at the bottom right to open About and read the license.
 
-Update both devices together. Avoid downgrading because older versions cannot read the updated keys and deletion markers. Network isolation or background suspension on phones can interrupt sync. Concurrent edits may overwrite each other. Keep a separate backup before major changes.
+Network isolation or background suspension on phones can interrupt sync. Concurrent edits may overwrite each other. Keep a separate backup before major changes.
