@@ -2,62 +2,46 @@
 
 # DailyTodo
 
-**每天一张清单，电脑和手机都能用。**  
-**One daily list on Windows and Android.**
+**简体中文** · [English](README_EN.md)
 
-个人免费 · 闭源 · 中文界面 · 无需注册  
-Free for personal use · Closed source · Chinese interface · No account required
+**每天一张清单，电脑和手机都能用。**
 
-[中文](#中文) · [English](#english) · [许可 / License](LICENSE) · [隐私 / Privacy](PRIVACY.md) · [风险 / Risks](DISCLAIMER.md) · [更新 / Changes](CHANGELOG.md)
+个人免费 · 闭源 · 中文界面 · 无需注册
 
-## 中文
+[下载 Windows x64 版](https://github.com/xyynmy/DailyTodo/releases/latest/download/DailyTodo-Windows-x64.zip)　·　[下载 Android 版](https://github.com/xyynmy/DailyTodo/releases/latest/download/DailyTodo.apk)　·　[更新记录](CHANGELOG.md)
 
-给事项选一天，时间可以留空。完成后打勾，它会移到当天末尾。周视图在手机上按日纵向排列，电脑宽窗口显示七列。两端都能离线编辑，回到同一可信网络后再同步。
+## 安排今天，也看看这一周
 
-### 安装
+- **记下待办**　选好日期，写下要做的事。时间没定就留空，之后随时可以修改。
+- **切换视图**　按天查看今天的安排，或切到周视图。手机按天上下排列，电脑宽窗口并排显示七天。
+- **整理清单**　打勾后，事项会移到当天末尾。也可以一次清除所有日期的已完成事项。
+- **离线使用**　电脑和手机都能独立编辑。想合并两边的清单时，再通过局域网同步。
 
-在本项目的 **Releases** 栏目查找 v1.0.0。请先阅读[个人免费使用许可](LICENSE)、[免责声明](DISCLAIMER.md)和[隐私说明](PRIVACY.md)。
+## 安装
 
-| 平台 | 文件 | 使用方法 |
-| --- | --- | --- |
-| Windows x64 | DailyTodo-Windows-x64.zip | 解压全部文件，保留 DLL 和 data 目录，运行 Windows 文件夹内的 DailyTodo.exe |
-| Android 6.0 及以上 | DailyTodo.apk | 核对来源和签名后安装。只在安装时按需允许该来源，随后关闭权限 |
+| 平台 | 下载后怎么做 |
+| --- | --- |
+| Windows x64 | 完整解压 ZIP，打开 Windows 文件夹，双击 DailyTodo.exe。请保留旁边的 DLL 和 data 文件夹。 |
+| Android 6.0 及以上 | 打开 APK 安装。如需允许此来源安装应用，请在安装后关闭该权限。 |
 
-Windows 程序未做 Authenticode 签名。请用 [SHA256SUMS.txt](SHA256SUMS.txt) 核对下载文件。如遇不明来源、校验不符或安全警告，请暂停安装并核查，不要关闭系统防护。
+安装前请阅读[个人免费使用许可](LICENSE)和[使用风险](DISCLAIMER.md)，并[核对文件校验值](SHA256SUMS.txt)。Windows 程序未签名。来源不明、校验不符或出现安全警告时，请暂停安装并核实，勿关闭系统防护。
 
-### 可选的局域网同步
+## 如何同步电脑和手机？
 
-1. 电脑和手机连接同一可信 Wi-Fi，在电脑右上角打开配对码。
-2. 手机上点右上角扫码，核对配对对象，再确认合并。请勿把二维码发给他人。
-3. 两端保持打开，等手机显示同步时间，用临时事项双向核对。访客网络或校园网可能限制设备互访。
+1. 两台设备连到同一个可信 Wi-Fi。在电脑右上角打开配对二维码。
+2. 在手机右上角扫码，核对设备后确认合并。**请勿分享二维码。**
+3. 保持两端打开，等手机显示同步时间，再检查两边的清单。
 
-**配对会合并待办及删除标记。** 请只配对自己的设备。配对密钥受系统保护，普通待办仍为明文。安卓扫码组件会发送诊断指标。重要安排请另行备份，不要依赖本应用提供准时告警。
+同步会合并待办，也会同步删除操作。请只配对自己的设备，重要内容另行备份。
 
-欢迎分享本项目链接。请勿自行转载安装包或冒充官方版本。普通问题可在 Issues 开启后提交，涉及隐私或安全时请先看[报告方式](SECURITY.md)。
+## 常见问题
 
-## English
+**为什么扫码后连不上？** 访客网络或校园网可能禁止设备互访。请换到允许设备互访的可信网络，并保持手机应用在前台。
 
-Pick a day and optionally a time. Check off a task to move it to the end of that day. Week view shows a daily agenda on phones and seven columns on wide windows. Edit offline and sync when both devices are back on the same trusted network.
+**设置时间后会响铃吗？** 时间用于安排清单。重要事项请另设闹钟。
 
-### Installation
+**可以分享给朋友吗？** 欢迎分享[官方下载页](https://github.com/xyynmy/DailyTodo/releases/latest)，请勿转载安装包。
 
-Look for v1.0.0 in this project’s **Releases**. Read the [personal license](LICENSE), [disclaimer](DISCLAIMER.md) and [privacy notice](PRIVACY.md) before installing.
+[隐私说明](PRIVACY.md) · [问题反馈](https://github.com/xyynmy/DailyTodo/issues) · [私密安全报告](SECURITY.md) · [第三方声明](THIRD_PARTY_NOTICES.md)
 
-| Platform | File | Instructions |
-| --- | --- | --- |
-| Windows x64 | DailyTodo-Windows-x64.zip | Extract everything. Keep the DLLs and data folder alongside Windows/DailyTodo.exe |
-| Android 6.0+ | DailyTodo.apk | Verify the source and signature. If needed, temporarily allow installation from this source and revoke that permission afterwards |
-
-The Windows executable is not Authenticode-signed. Compare the download with [SHA256SUMS.txt](SHA256SUMS.txt). Stop and investigate unexpected sources, mismatches or security warnings. Keep system protections enabled.
-
-### Optional LAN sync
-
-1. Connect both devices to the same trusted Wi-Fi. Open the pairing code at the top right on Windows.
-2. Scan from the top right on Android. Verify the other device before confirming the merge. Keep the code private.
-3. Leave both apps open. Check the sync time and try a temporary task in both directions. Guest and campus networks may block peer connections.
-
-**Pairing merges tasks and deletion markers.** Pair only your own devices. The system protects pairing keys. Active tasks remain in plain text. The Android scanner SDK sends diagnostic metrics. Back up critical plans separately and do not rely on this app for timely alerts.
-
-Share the project link. Do not republish installers or impersonate official builds. Use Issues for general feedback when enabled. For sensitive reports see [Security](SECURITY.md).
-
-[第三方声明 / Third-party notices](THIRD_PARTY_NOTICES.md) · Copyright © 2026 [@xyynmy](https://github.com/xyynmy)
+Copyright © 2026 [@xyynmy](https://github.com/xyynmy)

@@ -1,41 +1,52 @@
-# 隐私说明 / Privacy notice
+# 隐私说明
+
+**简体中文** · [English](PRIVACY_EN.md) · [DailyTodo](README.md)
 
 DailyTodo 1.0.0 · @xyynmy · 2026-12-19
 
-### 数据存在哪里？
+## 谁能看到我的待办？
 
-无需注册。开发者没有为待办提供云端存储或中转服务器。应用在本机保存标题、日期、可选时间、完成和删除状态、任务标识、修订信息、随机设备标识，以及配对后使用的密钥和对端地址。Windows 首次使用可能导入旧版 items.xml。**普通待办和备份仍为明文。** 配对密钥使用 Windows 当前用户的 DPAPI 或 Android Keystore 管理的 AES 密钥加密。系统账户受控时仍有泄露风险。应用在设备上单独记录已接受的协议版本，不同步这项记录。
+无需注册，断网也能使用。待办保存在你的设备上，开发者没有存储或中转待办的服务器，无法通过后台查看你的清单。
 
-### 扫码和同步会传输什么？
+**本地待办和备份以明文保存。** 能读取这些文件的人也能看到内容。请保护好设备和系统账户，不要与他人共用数据目录。
+
+## 什么时候会用到相机和网络？
+
+| 操作 | 会发生什么 |
+| --- | --- |
+| 只在本机记待办 | 不需要相机，可以离线使用。 |
+| 在安卓手机打开扫码 | 相机用于识别配对码。图像在手机上处理，DailyTodo 不保存画面。Google ML Kit 会向 Google 发送诊断和使用数据，拒绝相机权限也可能产生初始化数据。 |
+| 与电脑同步 | 两台设备在局域网内加密传输待办。网络中的其他人可能看到设备地址和流量。 |
+
+**请勿分享配对二维码。** 拿到二维码且能连接电脑的人可能查看或修改全部待办。若已泄露，请[立即断开并重新配对](SECURITY.md)。
+
+## 删除后还会留下什么？
+
+删除记录中不保留待办原文，只保留同步所需的标识和状态等信息，目前不会自动过期。同步后，删除操作会传到另一台设备。断开配对不会清除已有副本，其他设备、导入文件和自行保存的备份中仍可能有原文。
+
+## 怎样清除本机数据？
+
+**操作不可撤销。** 确认不再需要这些记录后，先在所有设备上断开配对并退出应用。
+
+- **Android** 在系统设置中找到 DailyTodo 的应用信息，进入存储页面，清除应用数据。
+- **Windows** 在文件资源管理器地址栏输入 `%LOCALAPPDATA%\DailyTodo`，删除 `lan-v1.json`、对应的 `.bak` 和 `.tmp` 文件，以及可能存在的 `items.xml`，以免再次导入。
+
+其他设备和个人备份需要分别清理。以上操作不能保证物理介质上的数据无法恢复。
+
+<details>
+<summary>本地记录、加密与网络细节</summary>
+
+本机记录标题、日期、可选时间、完成和删除状态、任务标识、修订信息、随机设备标识，配对后还保存密钥和对端地址。接受协议的版本仅在本机记录。Windows 首次使用可能导入 items.xml。首次同意后打开数据时会清理应用管理的旧删除记录和同步备份。删除标记只含任务标识、删除状态、修订号与写入设备标识。
+
+Windows 通过当前用户的 DPAPI 保护配对密钥，Android 使用 Keystore 管理的 AES 密钥。系统账户受控时仍有泄露风险。二维码含共享密钥。开启配对后，电脑监听 TCP 和 UDP 端口 41728，手机连接已知地址或广播发现消息。待办快照通过 AES-GCM 加密传输。
+
+</details>
+
+<details>
+<summary>Google 收到哪些诊断数据？</summary>
 
 不使用同步时可以拒绝相机权限。打开安卓扫码功能时，应用初始化 Google ML Kit 并 在设备上处理图像，DailyTodo 不保存相机画面。依据 [Google 的说明](https://developers.google.com/ml-kit/android-data-disclosure)，SDK 会向 Google 发送诊断和使用指标，可能包括设备型号与系统、应用版本、安装标识、延迟、图像格式与尺寸、功能事件和错误码。Google 使用这些数据维护和改进服务、检测滥用。详见 [ML Kit 条款](https://developers.google.com/ml-kit/terms)与 [Google 隐私政策](https://policies.google.com/privacy)。拒绝相机权限不保证阻止 SDK 初始化指标。
 
-开启配对后，电脑监听 TCP 和 UDP 41728。手机尝试联系已知地址或发送局域网发现广播。网络中的其他人可能观察到设备地址与流量。待办快照通过 AES-GCM 加密传输。**二维码含共享密钥，持有码的人在可连接时可能读取或修改全部事项。** 如有泄露，请在电脑端断开配对后重新生成，逐台重新配对。
+</details>
 
-### 如何删除？
-
-**删除后只保留任务标识、删除状态、修订号与写入设备标识，供同步使用。** 首次同意后打开数据时会清理本应用管理的旧删除记录和同步备份。旧版、其他设备、导入源及自行备份的副本仍可能保留原文。 当前没有自动过期机制。断开配对不会删除任务或撤回已有副本。请勿用同一数据目录与不同人共享。
-
-彻底清理前先在所有设备断开配对并退出应用。仅在确定不再需要记录后，清除安卓应用存储，并在 Windows 的 %LOCALAPPDATA%\DailyTodo 中移除 lan-v1.json、其 .bak 和 .tmp 副本及旧版 items.xml，否则旧记录可能再次导入。另行处理其他设备与自行创建的备份。该操作不可撤销，不能保证物理介质上的安全擦除。
-
-公开反馈只提交脱敏信息。隐私或安全问题请参阅[安全说明](SECURITY.md)。GitHub 对网站访问和下载另有[隐私声明](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)。
-
-## English
-
-### Where is data stored?
-
-No account is required. The developer operates no cloud storage or relay for your tasks. Local files contain titles, dates, optional times, completion and deletion states, task IDs, revisions, a random device ID and, after pairing, a shared secret and peer address. Windows may import the older items.xml on first use. **Active tasks and their backups remain in plain text.** The pairing key is protected by current-user Windows DPAPI or an AES key managed by Android Keystore. A compromised account may still expose it. The accepted terms version is stored locally and never synced.
-
-### What leaves the device?
-
-You can decline camera access and use the app locally. Android initializes Google ML Kit when you open the scanner for on-device scanning. DailyTodo does not store camera frames. According to [Google’s disclosures](https://developers.google.com/ml-kit/android-data-disclosure), the SDK sends diagnostic and usage metrics to Google. These may include model and OS, app version, installation identifiers, latency, image format and dimensions, feature events and error codes. Google uses metrics to maintain and improve services and detect abuse. See [ML Kit terms](https://developers.google.com/ml-kit/terms) and [Google Privacy Policy](https://policies.google.com/privacy). Denying camera access may not prevent SDK initialization metrics.
-
-When pairing is enabled, Windows listens on TCP and UDP port 41728. Android tries known addresses or broadcasts a discovery message. Network observers may see addresses and traffic patterns. Task snapshots use AES-GCM in transit. **The QR code contains a shared key. Anyone with the code and network access may read or change all tasks.** If exposed, disconnect on Windows, generate a fresh code and pair trusted devices again.
-
-### How do I delete data?
-
-**Deletion retains only the task ID, deletion flag, revision and writer ID for sync.** When the store opens after acceptance, it removes legacy deleted content from managed sync files and their backup. Older versions, other devices, import sources and independent backups can still retain copies. There is no automatic expiry. Unpairing does not erase tasks or recall copies. Avoid sharing one data store across different people.
-
-To remove local records, first unpair and exit on every device. Only if you no longer need the records, clear Android app storage and remove lan-v1.json, its .bak and .tmp copies and legacy items.xml from %LOCALAPPDATA%\DailyTodo on Windows. Otherwise, earlier records may be imported again. Address other devices and personal backups separately. This is irreversible and does not guarantee secure physical erasure.
-
-Redact public feedback. See [Security](SECURITY.md) for privacy and security concerns. Website visits and downloads are subject to [GitHub’s privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+网站访问和下载适用 [GitHub 隐私声明](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)。如有隐私问题，请[私密反馈](SECURITY.md)。

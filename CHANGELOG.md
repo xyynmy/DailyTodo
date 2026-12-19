@@ -1,21 +1,10 @@
-# 版本记录 / Changelog
+# 更新记录
 
-## v1.0.0 · 首次正式发布 / Initial release
+**简体中文** · [English](CHANGELOG_EN.md) · [DailyTodo](README.md)
 
-### 中文
+## v1.0.0 · 首次正式发布
 
-- Windows x64 和 Android 均支持离线管理待办。时间可选，可按日或按周查看，手机周视图按天分组。
-- 支持一次清除所有日期的已完成事项。
-- 扫码配对后可在局域网内加密同步。系统保护配对密钥，删除标记不包含事项原文。原始导入文件保持不变。
-- 首次使用时显示协议。点击右下角版本号可查看关于页面和许可说明。
-
-网络隔离或手机后台挂起可能中断同步，同时编辑可能互相覆盖。重要操作前请单独备份。
-
-### English
-
-- Manage tasks offline on Windows x64 and Android. Times are optional. Switch between day and week views. On phones, the weekly view groups tasks by day.
-- Clear completed tasks across all dates in one step.
-- Pair by QR code for encrypted LAN sync. The operating system protects pairing keys. Deletion markers omit task text. Original import files remain unchanged.
-- Review the terms on first use. Tap the version number at the bottom right to open About and read the license.
-
-Network isolation or background suspension on phones can interrupt sync. Concurrent edits may overwrite each other. Keep a separate backup before major changes.
+- 在 Windows 和 Android 上离线添加、修改和删除待办，时间可以留空。
+- 在日视图和周视图之间切换。
+- 勾选完成后，事项自动移到当天末尾。支持一次清除所有日期的已完成事项。
+- 扫码配对电脑与手机，通过局域网加密同步清单。
