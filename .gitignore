@@ -1,0 +1,23 @@
+# Allow only reviewed public files
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/DISCLAIMER.md
+!/PRIVACY.md
+!/SECURITY.md
+!/CHANGELOG.md
+!/THIRD_PARTY_NOTICES.md
+!/SHA256SUMS.txt
+!/assets/
+/assets/*
+!/assets/icon.png
+!/notices/
+/notices/*
+!/notices/android.txt
+!/notices/windows.txt
+!/notices/androidx.txt
+!/notices/android-dependencies.txt
+!/notices/flutter-license.txt
+!/notices/google.txt
+!/notices/libyuv.txt

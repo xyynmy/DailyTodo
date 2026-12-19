@@ -1,0 +1,2 @@
+7fffd42d39e399d40f4e50725896b7e9b8851eb476f4a33dd5d741b31083e906  DailyTodo.apk
+65d6e89f22efef3a85f320545cb444ff6ed42dc3b2fa15ed95acef19ba33cd17  DailyTodo-Windows-x64.zip
