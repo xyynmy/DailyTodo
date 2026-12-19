@@ -16,7 +16,7 @@ Free for personal use · Closed source · Chinese interface · No account requir
 
 ### 安装
 
-在本项目的 **Releases** 栏目查找 v1.0.0（构建号 4）。请先阅读[个人免费使用许可](LICENSE)、[免责声明](DISCLAIMER.md)和[隐私说明](PRIVACY.md)。
+在本项目的 **Releases** 栏目查找 v1.0.0。请先阅读[个人免费使用许可](LICENSE)、[免责声明](DISCLAIMER.md)和[隐私说明](PRIVACY.md)。
 
 | 平台 | 文件 | 使用方法 |
 | --- | --- | --- |
@@ -41,7 +41,7 @@ Pick a day and optionally a time. Check off a task to move it to the end of that
 
 ### Installation
 
-Look for v1.0.0 (build 4) in this project’s **Releases**. Read the [personal license](LICENSE), [disclaimer](DISCLAIMER.md) and [privacy notice](PRIVACY.md) before installing.
+Look for v1.0.0 in this project’s **Releases**. Read the [personal license](LICENSE), [disclaimer](DISCLAIMER.md) and [privacy notice](PRIVACY.md) before installing.
 
 | Platform | File | Instructions |
 | --- | --- | --- |

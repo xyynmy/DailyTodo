@@ -4,7 +4,7 @@
 
 本项目若已启用 GitHub 私密漏洞报告，请使用 **Security → Report a vulnerability**。提供版本、系统、影响范围，以及仅使用虚构数据的最小复现步骤。若入口不可用，可在 Issues 中只请求 [@xyynmy](https://github.com/xyynmy) 开通私密渠道，不要公开漏洞细节。隐私请求同样不要附带真实数据。
 
-请注明具体构建号。当前审核范围为 1.0.0（构建号 4）。不承诺固定响应时间。
+当前审核范围为 v1.0.0。不承诺固定响应时间。
 
 ## English
 
@@ -12,4 +12,4 @@
 
 When GitHub private vulnerability reporting is enabled, use **Security → Report a vulnerability**. Include version, operating system, impact and minimal reproduction steps using fictional data only. If unavailable, open an Issue asking [@xyynmy](https://github.com/xyynmy) for a private channel without posting sensitive details. Keep real user data out of privacy requests as well.
 
-Include the build number. The current review scope is 1.0.0 (build 4). No response time is guaranteed.
+The current review scope is v1.0.0. No response time is guaranteed.
