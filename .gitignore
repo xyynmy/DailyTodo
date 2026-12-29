@@ -15,12 +15,9 @@
 !/notices/
 /notices/*
 !/notices/android.txt
-!/notices/windows.txt
 !/notices/androidx.txt
 !/notices/android-dependencies.txt
 !/notices/flutter-license.txt
-!/notices/google.txt
-!/notices/libyuv.txt
 !/README_EN.md
 !/CHANGELOG_EN.md
 !/SECURITY_EN.md

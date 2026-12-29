@@ -4,44 +4,52 @@
 
 [简体中文](README.md) · **English**
 
-**One daily list for Windows and Android.**
+**A simple offline planner for Android.**
 
-Free for personal use · Closed source · Chinese interface · No account required
+Write down what you want to do today. Leave the time blank until you know when you’ll do it.
 
-[Download for Windows x64](https://github.com/xyynmy/DailyTodo/releases/latest/download/DailyTodo-Windows-x64.zip) · [Download for Android](https://github.com/xyynmy/DailyTodo/releases/latest/download/DailyTodo.apk) · [What’s new](CHANGELOG_EN.md)
+Free for personal use · Closed source · Chinese interface · No ads, account or subscription
 
-## Plan your day or your week
+[Download for Android](https://github.com/xyynmy/DailyTodo/releases/latest/download/DailyTodo.apk) · [Changelog](CHANGELOG_EN.md) · [Feedback](https://github.com/xyynmy/DailyTodo/discussions)
 
-- **Add a task.** Pick a date and enter a title. Leave the time blank if you’re unsure. You can edit it later.
-- **Switch views.** View one day or a full week. Phones group tasks by day in a vertical list. Wide windows show seven columns.
-- **Tidy up.** Check a task to move it to the bottom of its day. You can clear completed tasks across all dates at once.
-- **Work offline.** Edit either list independently and sync on your local network when ready.
+## Start with today
+
+1. Tap **+**, enter a task and choose a date. Tap any existing task to edit it.
+2. Tap the **bell** beside the time to get a reminder when the task is due or in advance. You can also choose a separate reminder date and time.
+3. Check a task to move it to the bottom of its day. You can clear completed tasks across all dates at once.
+
+Tap **周视图** at the top right to browse a week grouped by day. Tap **日视图** to return to a single day.
 
 ## Install
 
-| Platform | After downloading |
-| --- | --- |
-| Windows x64 | Extract the entire ZIP. Open the Windows folder and run DailyTodo.exe. Keep the DLLs and data folder alongside it. |
-| Android 6.0 or later | Open the APK. If prompted, allow installation from this source and revoke that permission afterward. |
-
-Read the [license](LICENSE) and [limitations](DISCLAIMER_EN.md) and [verify the checksum](SHA256SUMS.txt) first. The Windows executable is unsigned. Stop and investigate any unknown source, checksum mismatch or security warning. Keep system protections enabled.
-
-## Sync your computer and phone
-
-1. Connect both devices to the same trusted Wi-Fi. Open the QR code at the top right on Windows.
-2. Scan from the top right on Android. Check the device before confirming the merge. **Keep the code private.**
-3. Keep both apps open until the phone shows a sync time. Check both lists.
-
-Sync merges tasks and propagates deletions. Pair only your own devices and back up important data separately.
+Requires Android 6.0 or later. Download **DailyTodo.apk** from the [official release page](https://github.com/xyynmy/DailyTodo/releases/latest). Read the [license](LICENSE) and [limitations](DISCLAIMER_EN.md) and [verify the checksum](SHA256SUMS.txt) before installation. If prompted, allow installation from this source and revoke that permission afterward.
 
 ## Common questions
 
-**Why won’t my phone connect?** Guest and campus networks may isolate devices. Try a trusted network that allows direct connections and keep the phone app in the foreground.
+**Does setting a time enable reminders?**
 
-**Will I get an alarm?** Times help organize the list. Set a separate alarm for important tasks.
+Enable reminders separately for each task. From a notification, tap 完成 to mark it complete or 10 分钟后提醒 to snooze for ten minutes.
 
-**Can I share DailyTodo?** Share the [official download page](https://github.com/xyynmy/DailyTodo/releases/latest). Please don’t redistribute installers.
+**Why didn’t I get a reminder?**
 
-[Privacy](PRIVACY_EN.md) · [Feedback](https://github.com/xyynmy/DailyTodo/issues) · [Security reports](SECURITY_EN.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)
+Open Settings (设置) at the bottom left. Check 允许提醒 and 系统通知设置. For delays, check 精确提醒 and your phone’s battery restrictions. See 设置 → 如何设置提醒 for help. Set a separate alarm for important tasks.
+
+**Does DailyTodo upload my tasks?**
+
+Tasks and reminders stay on your phone. The app needs no internet or camera permission. GitHub links open in your browser or another app.
+
+**Can I restore my list on a new phone?**
+
+There is no cloud recovery. Save important information separately before switching phones, uninstalling or clearing app data.
+
+**Can I share DailyTodo?**
+
+Share the [official download page](https://github.com/xyynmy/DailyTodo/releases/latest). Please don’t redistribute installers.
+
+## Feedback and support
+
+Use 设置 → 意见反馈 to join [Discussions](https://github.com/xyynmy/DailyTodo/discussions) or [report a bug](https://github.com/xyynmy/DailyTodo/issues). Keep personal tasks and unredacted screenshots private.
+
+[Privacy](PRIVACY_EN.md) · [Private security reports](SECURITY_EN.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)
 
 Copyright © 2026 [@xyynmy](https://github.com/xyynmy)
