@@ -6,4 +6,4 @@ Found a vulnerability or privacy issue? [Report it privately](https://github.com
 
 Include the app version, operating system, potential impact and steps to reproduce with fictional data. **Never post data files, personal tasks or unredacted screenshots.**
 
-Reports currently cover v1.0.0. No response time is guaranteed.
+Reports currently cover v1.1.0. No response time is guaranteed.

@@ -1,1 +1,1 @@
-d8c3eb55148352fb7b7179cafeedbeddec24b65a9fc1cb664fa1df01b1bbf962  DailyTodo.apk
+86f4be8d4240a739604964220cafc43da513e8f4253f8811e077bbd7c4bf8715  DailyTodo.apk

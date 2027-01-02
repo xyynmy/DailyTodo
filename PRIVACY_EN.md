@@ -2,7 +2,7 @@
 
 [简体中文](PRIVACY.md) · **English** · [DailyTodo](README_EN.md)
 
-DailyTodo 1.0.0 · @xyynmy · 2026-12-29
+DailyTodo 1.1.0 · @xyynmy · 2026-12-29
 
 ## Where are my tasks stored?
 
@@ -16,6 +16,8 @@ Your phone stores task text, dates, optional times, completion status, reminder 
 | --- | --- |
 | Notifications | Show task reminders. You can turn these off in system settings. |
 | Exact alarms | Optional. Allowing exact alarms can reduce delays. |
+| Full-screen alerts | Optionally show alarm controls on the lock screen. |
+| Foreground playback, wake lock and vibration | Play the selected alarm tone and optionally vibrate while ringing. Tone preferences stay on your device. |
 | Restart recovery | Reschedule pending reminders after your phone restarts. |
 
 Reminders are scheduled on your phone. The app and Android store notification details such as task titles and reminder times. **Titles may appear on the lock screen and in notification history.** You can hide sensitive content in system settings.

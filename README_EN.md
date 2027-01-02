@@ -20,6 +20,13 @@ Free for personal use · Closed source · Chinese interface · No ads, account o
 
 Tap **周视图** at the top right to browse a week grouped by day. Tap **日视图** to return to a single day.
 
+## Alarms and overdue tasks
+
+- **For an audible alarm**, tap the bell, select 闹铃提醒 and choose a time. Regular notifications are the default. Adjust the tone, duration and vibration under 设置 → 闹铃设置.
+- **For unfinished tasks from earlier days**, open today’s day view to handle them individually or move them all to today. Automatic rollover (自动顺延未完成事项) is off by default. Moving tasks to today clears task times and expired reminders but keeps future custom reminders.
+
+Allow notifications and exact alarms to use alarm reminders. Without exact alarm access, DailyTodo uses regular notifications. Full-screen alerts depend on lock-screen permissions. Alarm volume, Do Not Disturb and battery settings can affect alerts.
+
 ## Install
 
 Requires Android 6.0 or later. Download **DailyTodo.apk** from the [official release page](https://github.com/xyynmy/DailyTodo/releases/latest). Read the [license](LICENSE) and [limitations](DISCLAIMER_EN.md) and [verify the checksum](SHA256SUMS.txt) before installation. If prompted, allow installation from this source and revoke that permission afterward.

@@ -2,7 +2,7 @@
 
 **简体中文** · [English](DISCLAIMER_EN.md) · [DailyTodo](README.md)
 
-DailyTodo 1.0.0 · @xyynmy · 2026-12-29
+DailyTodo 1.1.0 · @xyynmy · 2026-12-29
 
 ## 使用说明
 
